@@ -1,4 +1,4 @@
-## Hey, I'm Cody 👋
+## Hey, I'm Cody 👾
 
 I'm an American technologist living in Porto, Portugal, with over two decades of experience in technology and a persistent curiosity about how things work.
 
