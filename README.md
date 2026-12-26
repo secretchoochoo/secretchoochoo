@@ -13,7 +13,7 @@ Somewhere along the way, I became just as interested in how people build technol
 - Retro Game Preservation · Static recompilation, reverse engineering, emulation, and giving classic games a future on modern hardware.
 
 **What I'm exploring**
-Much of my personal development time these days revolves around retro video game preservation, particularly the Sega Genesis / Mega Drive and the possibilities of static recompilation.
+Much of my personal development time these days revolves around video game modification and preservation, particularly the Sega Genesis / Mega Drive and the possibilities of static recompilation.
 
 I'm fascinated by the challenge of preserving the behavior, character, and occasional peculiarities of games written decades ago while allowing them to benefit from modern hardware.
 
