@@ -2,7 +2,7 @@
 
 I'm an American technologist living in Porto, Portugal, with over two decades of experience in technology and a persistent curiosity about how things work.
 
-My career began in the hardware industry, working with companies like AMD, where I developed an enduring fascination with software. That curiosity eventually led me into virtualization at VMware, DevOps at GitLab, identity and access management at Strata Identity, and ultimately blockchain infrastructure at Valigator, where I currently serve as Director of Operations & Security.
+My career began in the hardware industry, working with companies like AMD, where I eventually developed an fascination with software. That curiosity eventually led me into virtualization at VMware, DevOps at GitLab, identity and access management at Strata Identity, and ultimately blockchain infrastructure at Valigator, where I currently serve as Director of Operations & Security.
 
 Somewhere along the way, I became just as interested in how people build technology together as I was in the technology itself.
 
